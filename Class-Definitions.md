@@ -1,3 +1,4 @@
+```
 // using : and indention syntax
 class Test:
     pass
@@ -14,3 +15,4 @@ struct Test:
 // A class that inherits from other classes
 class Test extends Testing, TestCase:
     pass
+```
