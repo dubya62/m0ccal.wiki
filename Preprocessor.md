@@ -7,7 +7,7 @@
 * Directives must be on a line by themselves (indentation and comments are fine)
 
 ## Supported Directives
-* import
+* import 
 
 ## Import directive
 * Normal example (importing everything from a file)
