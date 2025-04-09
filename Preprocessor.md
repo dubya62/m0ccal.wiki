@@ -7,7 +7,7 @@
 * Directives must be on a line by themselves (indentation and comments are fine)
 
 ## Supported Directives
-* import [import](https://github.com/dubya62/m0ccal/wiki/Preprocessor#import-directive)
+* [import](https://github.com/dubya62/m0ccal/wiki/Preprocessor#import-directive)
 
 ## Import directive
 * Normal example (importing everything from a file)
