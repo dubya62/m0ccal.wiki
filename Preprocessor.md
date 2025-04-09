@@ -10,25 +10,25 @@
 * [import](https://github.com/dubya62/m0ccal/wiki/Preprocessor#import-directive)
 
 ## Import directive
-* Normal example (importing everything from a file)
+* Normal example (importing a file)
 ```
-// import everything from testfile
-#import testfile.*
+// import testfile
+#import testfile
 
 // requires typing the entire location out
 testfile.TestClass.testFunction()
 ```
 * Leading `.` go up a parent directory
 ```
-// import TestClass from ../../testfile
-#import ..testfile.TestClass
+// import from ../../testfile
+#import ..testfile
 
 // requires typing the entire location out
 ..testfile.TestClass.testFunction()
 ```
 * Luckily, `use-as` allows aliasing long path names for an entire scope
 ```
-#import ..testfile.TestClass
+#import ..testfile
 
 use TC as ..testfile.TestClass
 
@@ -39,7 +39,7 @@ TC.testFunction()
 ```
 * You can traverse directories with import statements
 ```
-#import testdir1.testdir2.testfile.TestClass
+#import testdir1.testdir2.testfile
 
 testdir1.testdir2.testfile.TestClass.testFunction()
 ```
